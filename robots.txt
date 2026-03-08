@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://skr-learn-portal.netlify.app/sitemap.xml
+
